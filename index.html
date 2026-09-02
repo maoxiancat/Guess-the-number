@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+    <div id="game1">
+        <div id="game1div1">
+            <div>这个游戏将会随机生成一个范围在1~100的数字，请猜出其准确的数值</div>
+        </div>
+        <div id="game1div2">
+            <div id="beginGame1" onClick="beginGame1()">开始游戏</div>
+            <input id="game1input1" class="disappear" type="text" v-model="gnumber" placeholder="请输入一个数字">
+            <div id="game1button1" class="disappear g1submit" onClick="submitNumber()">提交</div>
+            <div id="game1div3"></div>
+        </div>
+        <div id="game1div4" class="disappear">
+            <div id="game1div5">已尝试次数：0</div>
+            <div>已知信息：<lable id="game1div6">0</lable> < number < <lable id="game1div7">101</lable></div>
+        </div>
+    </div>
+    <script src="./index.js"></script>
+</body>
+</html>
